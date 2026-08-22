@@ -1,0 +1,98 @@
+[
+  {
+    "id": "WU1IcnlhblJYdGxOTGNkVg",
+    "title": "(28) [Furiosa] instalar sissibar",
+    "status": "needsAction",
+    "due": "",
+    "notes": "",
+    "completed": "",
+    "updated": "2025-12-04T20:30:03.913Z",
+    "selfLink": "https://www.googleapis.com/tasks/v1/lists/TGFObUZKQl9mMnFNUXFfTQ/tasks/WU1IcnlhblJYdGxOTGNkVg",
+    "parent": "",
+    "position": "00000000000000000000"
+  },
+  {
+    "id": "aXpoNXRnNkM4N015djVFNQ",
+    "title": "(27) [Furiosa] contratar serralheiro e fazer sissibar",
+    "status": "needsAction",
+    "due": "",
+    "notes": "",
+    "completed": "",
+    "updated": "2025-12-04T20:29:58.014Z",
+    "selfLink": "https://www.googleapis.com/tasks/v1/lists/TGFObUZKQl9mMnFNUXFfTQ/tasks/aXpoNXRnNkM4N015djVFNQ",
+    "parent": "",
+    "position": "00000000000000000001"
+  },
+  {
+    "id": "bmY1TkdmSFhOeFJ4RU5Tdw",
+    "title": "(26) [Furiosa] pesquisar serralheiro para fazer sissibar",
+    "status": "needsAction",
+    "due": "",
+    "notes": "",
+    "completed": "",
+    "updated": "2025-12-04T20:29:49.349Z",
+    "selfLink": "https://www.googleapis.com/tasks/v1/lists/TGFObUZKQl9mMnFNUXFfTQ/tasks/bmY1TkdmSFhOeFJ4RU5Tdw",
+    "parent": "",
+    "position": "00000000000000000002"
+  },
+  {
+    "id": "QVRMT3YtcHVpVlUySGtmOA",
+    "title": "(25) [Furiosa] projetar sissibar (medidas e design)",
+    "status": "needsAction",
+    "due": "",
+    "notes": "",
+    "completed": "",
+    "updated": "2025-12-04T20:29:43.399Z",
+    "selfLink": "https://www.googleapis.com/tasks/v1/lists/TGFObUZKQl9mMnFNUXFfTQ/tasks/QVRMT3YtcHVpVlUySGtmOA",
+    "parent": "",
+    "position": "00000000000000000003"
+  },
+  {
+    "id": "VU13SnZtdDBzZEJQMDE3Rg",
+    "title": "(24) [Furiosa] instalar guarda-pó com acabamento",
+    "status": "needsAction",
+    "due": "",
+    "notes": "",
+    "completed": "",
+    "updated": "2025-12-04T20:29:37.398Z",
+    "selfLink": "https://www.googleapis.com/tasks/v1/lists/TGFObUZKQl9mMnFNUXFfTQ/tasks/VU13SnZtdDBzZEJQMDE3Rg",
+    "parent": "",
+    "position": "00000000000000000004"
+  },
+  {
+    "id": "bU1pbEVhcEhUYkpNRjJINg",
+    "title": "(23) [Furiosa] imprimir peça de acabamento do guarda-pó",
+    "status": "needsAction",
+    "due": "",
+    "notes": "",
+    "completed": "",
+    "updated": "2025-12-04T20:29:30.727Z",
+    "selfLink": "https://www.googleapis.com/tasks/v1/lists/TGFObUZKQl9mMnFNUXFfTQ/tasks/bU1pbEVhcEhUYkpNRjJINg",
+    "parent": "",
+    "position": "00000000000000000005"
+  },
+  {
+    "id": "a2FEaDhzUU1rb08tcURqZA",
+    "title": "(22) [Furiosa] desenhar peça 3D para acabamento do guarda-pó",
+    "status": "needsAction",
+    "due": "",
+    "notes": "",
+    "completed": "",
+    "updated": "2025-12-04T20:29:24.418Z",
+    "selfLink": "https://www.googleapis.com/tasks/v1/lists/TGFObUZKQl9mMnFNUXFfTQ/tasks/a2FEaDhzUU1rb08tcURqZA",
+    "parent": "",
+    "position": "00000000000000000006"
+  },
+  {
+    "id": "ZG9mUUNqRjBsRS01WUFjSw",
+    "title": "(18) [Furiosa] consertar luz do freio",
+    "status": "needsAction",
+    "due": "",
+    "notes": "",
+    "completed": "",
+    "updated": "2025-12-04T20:29:00.612Z",
+    "selfLink": "https://www.googleapis.com/tasks/v1/lists/TGFObUZKQl9mMnFNUXFfTQ/tasks/ZG9mUUNqRjBsRS01WUFjSw",
+    "parent": "",
+    "position": "00000000000000000007"
+  }
+]
