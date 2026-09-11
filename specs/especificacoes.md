@@ -16,7 +16,10 @@ Documentação técnica completa do triciclo elétrico Furiosa.
 | Saliência magnética | Lq−Ld ≈ 6.41 µH (~6.6%) |
 | Indutância | L = 97.31 µH |
 | Flux linkage | 16.4 mWb (−10% do detectado) |
+| Polos do rotor | 48 polos (24 pares de polos) — contados em 11/09/2026 |
 | Construção | Shaft fixo, roda gira em torno do eixo |
+
+> **VESC Tool — Motor Poles = 48** (o campo recebe o nº de polos, não os pares). RPM mecânico = ERPM ÷ 24. Valor errado só afeta velocímetro/odômetro/eficiência, não o controle FOC.
 
 **Status do sensor Hall:**
 - Hall 3: **Falha confirmada** (cabo partido na entrada do axle ou sensor defeituoso)
